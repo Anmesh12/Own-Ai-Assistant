@@ -1,0 +1,6 @@
+{
+  "name": "Ada - Voice AI Assistant",
+  "description": "A real-time, voice-to-voice AI assistant web app featuring a glassmorphism futuristic interface, real-time waveform visualization, and manual PCM audio streaming.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
